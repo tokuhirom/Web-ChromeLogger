@@ -47,7 +47,7 @@
          "requires" : {
             "JSON::XS" : "0",
             "MIME::Base64" : "0",
-            "perl" : "5.008005"
+            "perl" : "5.024"
          }
       },
       "test" : {
