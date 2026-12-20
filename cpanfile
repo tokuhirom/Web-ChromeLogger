@@ -1,4 +1,4 @@
-requires 'perl', '5.008005';
+requires 'perl', '5.024';
 requires 'JSON::XS';
 requires 'MIME::Base64';
 
